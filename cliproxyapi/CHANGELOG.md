@@ -1,3 +1,7 @@
+# 8.1.15-1
+
+- Update CLIProxyAPI to 8.1.15; upstream checksum pinned.
+
 # 8.1.8-1
 
 - Update CLIProxyAPI to 8.1.8; upstream checksum pinned.
