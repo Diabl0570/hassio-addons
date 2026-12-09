@@ -1,3 +1,7 @@
+# 8.1.8-2
+
+- Update CPA Manager Plus to 1.14.12; upstream checksum pinned.
+
 # 8.1.8-1
 
 - Update CLIProxyAPI to 8.1.8; upstream checksum pinned.
