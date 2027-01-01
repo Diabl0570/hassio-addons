@@ -1,6 +1,6 @@
 {
   "repository": "router-for-me/CLIProxyAPI",
-  "version": "8.1.23",
-  "asset": "CLIProxyAPI_8.1.23_linux_amd64.tar.gz",
-  "sha256": "29bf9f8e78220c627e3bb04e7a9cded00daa0286e7cbdd6fb590abbd1d01ebb2"
+  "version": "8.2.0",
+  "asset": "CLIProxyAPI_8.2.0_linux_amd64.tar.gz",
+  "sha256": "e8cab3bb4478fbc44ada97e7573e4490646943543eb53a21facde8c96b6ccd4a"
 }
